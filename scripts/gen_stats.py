@@ -26,7 +26,7 @@ query($login:String!) {
   user(login:$login) {
     followers { totalCount }
     following { totalCount }
-    repositories(first:100, ownerAffiliations:OWNER, isFork:false,
+    repositories(first:100, ownerAffiliations:OWNER, isFork:false, privacy:PUBLIC,
                  orderBy:{field:STARGAZERS, direction:DESC}) {
       totalCount
       nodes {
@@ -80,7 +80,7 @@ def collect(u):
     top = sorted(langs.items(), key=lambda kv: -kv[1]["size"])[:6]
     c = u["contributionsCollection"]
     return {
-        "repos": 12,
+        "repos": u["repositories"]["totalCount"],
         "stars": sum(r["stargazerCount"] for r in repos),
         "followers": u["followers"]["totalCount"],
         "commits": c["totalCommitContributions"] + c["restrictedContributionsCount"],

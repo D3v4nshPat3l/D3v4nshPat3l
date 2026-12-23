@@ -105,6 +105,10 @@ This README is the index. **[devansh-patel-hacker.vercel.app](https://devansh-pa
 </tr>
 </table>
 
+<a href="https://github.com/D3v4nshPat3l/Unlocked"><img src="assets/card-unlocked.svg" width="100%" alt="Unlocked — nine security tools that run in the browser, five CTF puzzles and 97 open-source security projects, no sign-up" /></a>
+
+> **Unlocked** runs in your browser, nothing to install: [open the live site](https://d3v4nshpat3l.github.io/Unlocked/)
+
 > Full case study for each of these — architecture, trade-offs and sample output — lives on the site: [ReconTitan](https://devansh-patel-hacker.vercel.app#p-recontitan) &#183; [HexForge Studio](https://devansh-patel-hacker.vercel.app#p-hexforge) &#183; [ULPF](https://devansh-patel-hacker.vercel.app#p-ulpf) &#183; [Interview Hub](https://devansh-patel-hacker.vercel.app#p-interviewhub)
 
 <details>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Unlocked - nine security tools that run in the browser, five CTF puzzles and 97 open-source security projects, with no sign-up">
+<title>Unlocked &#183; nothing here is locked</title>
+<defs>
+  <linearGradient id="un-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#140706"/><stop offset="1" stop-color="#06050a"/>
+  </linearGradient>
+  <radialGradient id="un-glow" cx="78%" cy="50%" r="46%">
+    <stop offset="0" stop-color="#ff4a2e" stop-opacity="0.17"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="un-core">
+    <stop offset="0" stop-color="#ffb46a" stop-opacity="0.95"/><stop offset="0.4" stop-color="#ff5a24" stop-opacity="0.45"/><stop offset="1" stop-color="#ff3a14" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="un-steel">
+    <stop offset="0" stop-color="#f3a58e"/><stop offset="0.35" stop-color="#fff0e6"/><stop offset="0.62" stop-color="#8d776d"/><stop offset="1" stop-color="#f0b98a"/>
+  </linearGradient>
+  <linearGradient id="un-body" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9c2415"/><stop offset="0.45" stop-color="#33160f"/><stop offset="1" stop-color="#7a4518"/>
+  </linearGradient>
+  <pattern id="un-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0 V26 M0 26 H26" stroke="#1d0c09" stroke-width="1" fill="none"/>
+  </pattern>
+  <style>
+    .m{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace}
+    .d{font-size:11.5px;fill:#b0938a}
+    .chip{font-size:9px;letter-spacing:1.1px;fill:#ffb39e}
+  </style>
+</defs>
+
+<rect x="1" y="1" width="1198" height="258" rx="12" fill="url(#un-bg)" stroke="#5a2015"/>
+<rect x="1" y="1" width="1198" height="258" rx="12" fill="url(#un-grid)" opacity="0.6"/>
+<rect x="1" y="1" width="1198" height="258" rx="12" fill="url(#un-glow)"/>
+<rect x="1" y="1" width="5" height="258" rx="2.5" fill="#ff4a2e" opacity="0.85"/>
+
+<g class="m">
+  <rect x="30" y="20" width="34" height="18" rx="4" fill="#2a0f0a" stroke="#8a3220"/>
+  <text x="47" y="33" font-size="10" font-weight="700" fill="#ff6a3a" text-anchor="middle">06</text>
+  <circle cx="78" cy="29" r="3.5" fill="#ff4a2e"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="90" y="33" font-size="9.5" letter-spacing="1.8" fill="#a0604c">LIVE IN YOUR BROWSER &#183; NO SIGN-UP</text>
+
+  <text x="30" y="86" font-size="40" font-weight="700" letter-spacing="3" fill="#fff0ea">UNLOCKED</text>
+  <text x="264" y="70" font-size="12" letter-spacing="2.2" fill="#ff6a3a">NOTHING HERE</text>
+  <text x="264" y="87" font-size="12" letter-spacing="2.2" fill="#ff6a3a">IS LOCKED</text>
+  <path d="M30 106 H500" stroke="#5a2015"/>
+
+  <text class="d" x="30" y="130">Security toolkit that runs entirely in the browser tab. Decode</text>
+  <text class="d" x="30" y="148">layers, check files, read tokens and find the attacker in a</text>
+  <text class="d" x="30" y="166">log, then use the same tools to crack five CTF puzzles.</text>
+  <text class="d" x="30" y="184">Nothing you paste is uploaded.</text>
+
+    <rect x="30" y="204" width="76" height="17" rx="3.5" fill="#2a0f0a" stroke="#7a2c1c"/><text class="chip" x="68" y="216" text-anchor="middle">JAVASCRIPT</text>
+    <rect x="112" y="204" width="64" height="17" rx="3.5" fill="#2a0f0a" stroke="#7a2c1c"/><text class="chip" x="144" y="216" text-anchor="middle">THREE.JS</text>
+    <rect x="182" y="204" width="40" height="17" rx="3.5" fill="#2a0f0a" stroke="#7a2c1c"/><text class="chip" x="202" y="216" text-anchor="middle">CTF</text>
+    <rect x="228" y="204" width="52" height="17" rx="3.5" fill="#2a0f0a" stroke="#7a2c1c"/><text class="chip" x="254" y="216" text-anchor="middle">OSINT</text>
+    <rect x="286" y="204" width="70" height="17" rx="3.5" fill="#2a0f0a" stroke="#7a2c1c"/><text class="chip" x="321" y="216" text-anchor="middle">FORENSICS</text>
+    <rect x="362" y="204" width="70" height="17" rx="3.5" fill="#2a0f0a" stroke="#7a2c1c"/><text class="chip" x="397" y="216" text-anchor="middle">BLUE TEAM</text>
+
+  <text x="1170" y="242" font-size="9.5" letter-spacing="1.6" fill="#7a4334" text-anchor="end">github.com/D3v4nshPat3l/Unlocked</text>
+</g>
+
+<!-- decoder peeling its layers -->
+<g>
+  <rect x="554" y="46" width="286" height="150" rx="7" fill="#0c0504" stroke="#5a2015"/>
+  <path d="M554 70 H840" stroke="#5a2015"/>
+  <g class="m">
+    <circle cx="568" cy="58" r="3" fill="#ff4a2e"/><circle cx="579" cy="58" r="3" fill="#ff8a3d"/><circle cx="590" cy="58" r="3" fill="#ffc163"/>
+    <text x="604" y="61.500" font-size="8.5" letter-spacing="1.4" fill="#a0604c">WORKBENCH / DECODER</text>
+    <text x="576" y="186" font-size="8.5" letter-spacing="1.2" fill="#a0604c">LAYERS PEELED AUTOMATICALLY</text>
+  </g>
+  <g class="m">
+    <rect x="566" y="82" width="262" height="24" rx="4" fill="#1c0b08" stroke="#4a2018"/>
+    <text x="576" y="98" font-size="8.5" letter-spacing="1.2" fill="#ff8a3d" font-weight="700">PASTE</text>
+    <text x="630" y="98" font-size="10.5" fill="#d9b3a4">NDI3MjY1NjE2YjIwNjk3…</text>
+  </g>
+  <g class="m"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.2;0.95;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="566" y="112" width="262" height="24" rx="4" fill="#1c0b08" stroke="#4a2018"/>
+    <text x="576" y="128" font-size="8.5" letter-spacing="1.2" fill="#ff8a3d" font-weight="700">BASE64</text>
+    <text x="630" y="128" font-size="10.5" fill="#d9b3a4">427265616b2069742074…</text>
+  </g>
+  <g class="m"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.4;0.95;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="566" y="142" width="262" height="24" rx="4" fill="#ff4a2e" stroke="#ff8a3d"/>
+    <text x="576" y="158" font-size="8.5" letter-spacing="1.2" fill="#1a0704" font-weight="700">HEX</text>
+    <text x="630" y="158" font-size="12" fill="#1a0704" font-weight="700">Break it to learn it.</text>
+  </g>
+</g>
+
+<!-- padlock -->
+<g transform="translate(934 140)">
+  <circle r="104" fill="url(#un-core)" opacity="0.22"/>
+  <g transform="translate(0 -26)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -30;0 -26;0 -26;0 0" keyTimes="0;0.1;0.14;0.17;0.95;1" dur="9s" repeatCount="indefinite"/>
+    <path d="M-36 6 V-42 a36 36 0 0 1 72 0 V-20" fill="none" stroke="#1c0b08" stroke-width="21" stroke-linecap="round"/>
+    <path d="M-36 6 V-42 a36 36 0 0 1 72 0 V-20" fill="none" stroke="url(#un-steel)" stroke-width="17" stroke-linecap="round"/>
+  </g>
+  <rect x="-66" y="-26" width="132" height="108" rx="20" fill="url(#un-body)" stroke="#ff8a6a" stroke-opacity="0.5"/>
+  <rect x="-54" y="-15" width="108" height="77" rx="13" fill="#170b09"/>
+  <circle cy="23" r="36" fill="url(#un-core)"><animate attributeName="opacity" values="0.3;0.3;1;0.7;0.95;0.7;0.3" keyTimes="0;0.1;0.16;0.35;0.6;0.94;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cy="23" r="21" fill="none" stroke="url(#un-steel)" stroke-width="5"/>
+  <path d="M0 11a7 7 0 0 1 4 12.700L6.500 35h-13L-4 23.700A7 7 0 0 1 0 11z" fill="#ffb25e"/>
+    <circle cx="-32" cy="71" r="3.6" fill="#4a2018"/><circle cx="-32" cy="71" r="3.6" fill="#ffb070"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20;0.22;0.94;1" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="-16" cy="71" r="3.6" fill="#4a2018"/><circle cx="-16" cy="71" r="3.6" fill="#ffb070"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.27;0.94;1" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="0" cy="71" r="3.6" fill="#4a2018"/><circle cx="0" cy="71" r="3.6" fill="#ffb070"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.30;0.32;0.94;1" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="16" cy="71" r="3.6" fill="#4a2018"/><circle cx="16" cy="71" r="3.6" fill="#ffb070"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.37;0.94;1" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="32" cy="71" r="3.6" fill="#4a2018"/><circle cx="32" cy="71" r="3.6" fill="#ffb070"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.40;0.42;0.94;1" dur="9s" repeatCount="indefinite"/></circle>
+</g>
+
+<g class="m">
+  <text x="1072" y="84" font-size="26" font-weight="700" fill="#ff6a3a" text-anchor="end">9</text><text x="1084" y="74" font-size="8.5" letter-spacing="1.4" fill="#a0705f">BROWSER</text><text x="1084" y="86" font-size="8.5" letter-spacing="1.4" fill="#a0705f">TOOLS</text>
+  <text x="1072" y="128" font-size="26" font-weight="700" fill="#ff6a3a" text-anchor="end">5</text><text x="1084" y="118" font-size="8.5" letter-spacing="1.4" fill="#a0705f">CTF</text><text x="1084" y="130" font-size="8.5" letter-spacing="1.4" fill="#a0705f">PUZZLES</text>
+  <text x="1072" y="172" font-size="26" font-weight="700" fill="#ff6a3a" text-anchor="end">97</text><text x="1084" y="162" font-size="8.5" letter-spacing="1.4" fill="#a0705f">OPEN-SOURCE</text><text x="1084" y="174" font-size="8.5" letter-spacing="1.4" fill="#a0705f">PROJECTS</text>
+</g>
+</svg>
