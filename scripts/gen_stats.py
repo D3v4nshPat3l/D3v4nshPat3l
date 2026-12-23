@@ -147,8 +147,8 @@ def render(d):
     <path d="M30 0 V30 M0 30 H30" stroke="#0a1720" stroke-width="1" fill="none"/>
   </pattern>
   <clipPath id="st-reveal">
-    <rect x="640" y="118" width="0" height="18">
-      <animate attributeName="width" values="0;{span:.0f};{span:.0f}" keyTimes="0;0.45;1" dur="5s" repeatCount="indefinite"/>
+    <rect x="640" y="118" width="{span:.0f}" height="18">
+      <animate attributeName="width" values="0;{span:.0f}" dur="2.2s" fill="freeze"/>
     </rect>
   </clipPath>
 </defs>
@@ -250,8 +250,8 @@ def render_contributions(d):
     <path d="M30 0 V30 M0 30 H30" stroke="#0a1720" stroke-width="1" fill="none"/>
   </pattern>
   <clipPath id="cg-reveal">
-    <rect x="{GRID_X}" y="{GRID_Y}" width="0" height="{7 * STEP}">
-      <animate attributeName="width" values="0;{grid_w};{grid_w}" keyTimes="0;0.42;1" dur="7s" repeatCount="indefinite"/>
+    <rect x="{GRID_X}" y="{GRID_Y}" width="{grid_w}" height="{7 * STEP}">
+      <animate attributeName="width" values="0;{grid_w}" dur="3s" fill="freeze"/>
     </rect>
   </clipPath>
 </defs>
